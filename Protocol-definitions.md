@@ -23,9 +23,11 @@
     <td>1</td>
     <td>0</td>
     <td>1</td>
-<td>1</td>
-<td>1</td>
-<td>1</td>
+    <td>1</td>
+    <td>1</td>
+    <td>1</td>
+    <td>1</td>
+    <td>1</td>
     <td>249</td>
   </tr>
 </table>
@@ -65,6 +67,10 @@ The transport layer pdu does not add any kind of information.
   </tr>
 </table>
 
++ **Flags:** This are the flags for the session layer (1 byte)
++ **SessionId:** This is the session id, which is defined to be maximal 127 
++ **Payload:** This is the payload of the session layer pdu (max. 253 byte)
+
 A session layer pdu can be maximal 255 byte (2 byte header, 253 byte payload) and minimal 2 byte header.
 
 # Presentation Layer (Layer 6)
@@ -73,6 +79,9 @@ A session layer pdu can be maximal 255 byte (2 byte header, 253 byte payload) an
 |--------|---------|
 | Flags  | Payload |
 | 1      | 252     |
+
++ **Flags:** This are the flags for the presentation layer (1 byte)
++ **Payload:** This is the payload of the presentation layer pdu (max. 252 byte)
 
 A presentation layer pdu can be maximal 253 byte (1 byte flags, 252 byte payload) and minimal 1 byte header.
 
@@ -96,5 +105,10 @@ A presentation layer pdu can be maximal 253 byte (1 byte flags, 252 byte payload
     <td>249</td>
   </tr>
 </table>
+
++ **Flags:** This are the flags for the application layer (1 byte)
++ **CommandId:** This are the commands for the application layer (1 byte)
++ **Length:** This is the length og the Payload (1 byte)
++ **Payload:** This is the payload of the application layer pdu (max. 249 byte)
 
 A application layer pdu can be maximal 252 byte (3 byte header, 249 byte payload) and minimal 3 byte header.
