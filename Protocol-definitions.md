@@ -6,7 +6,7 @@
     <th>Layer 4</th>
     <th colspan="2">Layer 5</th>
     <th>Layer 6</th>
-    <th colspan="3">Layer 7</th>
+    <th colspan="4">Layer 7</th>
   </tr>
   <tr>
     <td>Size</td>
