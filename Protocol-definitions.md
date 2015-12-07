@@ -20,12 +20,10 @@ The transport layer pdu does not add any kind of information.
 ======
 
 <table>
-<th>
   <tr>
-    <td colspan="2">Header</td>
-    <td>Payload</td>
+    <th colspan="2">Header</th>
+    <th>Payload</th>
   </tr>
-</th>
   <tr>
     <td>Flags</td>
     <td>SessionId</td>
