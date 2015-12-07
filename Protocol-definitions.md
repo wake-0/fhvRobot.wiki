@@ -19,10 +19,16 @@ The transport layer pdu does not add any kind of information.
 # Session Layer
 ======
 
-| Header | Payload |
-|--------|---------|
-| Flags  | SessionId | Payload |
-| 1      | 1     | 253 |
+<table>
+  <tr>
+    <td>One</td>
+    <td>Two</td>
+  </tr>
+  <tr>
+    <td colspan="2">Three</td>
+  </tr>
+</table>
+
 
 # Presentation Layer
 ======
