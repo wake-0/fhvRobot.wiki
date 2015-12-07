@@ -107,7 +107,7 @@ A presentation layer pdu can be maximal 253 byte (1 byte flags, 252 byte payload
 </table>
 
 + **Flags:** This are the flags for the application layer (1 byte)
-+ **CommandId:** This are the commands for the application layer (1 byte)
++ **[CommandId](https://github.com/Blackjack92/fhvRobot/wiki/Command-definitions):** This are the commands for the application layer (1 byte)
 + **Length:** This is the length og the Payload (1 byte)
 + **Payload:** This is the payload of the application layer pdu (max. 249 byte)
 
