@@ -21,14 +21,22 @@ The transport layer pdu does not add any kind of information.
 
 <table>
   <tr>
-    <td>One</td>
-    <td>Two</td>
+    <td colspan="2">Header</td>
+    <td>Payload</td>
   </tr>
   <tr>
-    <td colspan="2">Three</td>
+    <td>Flags</td>
+    <td>SessionId</td>
+    <td>Payload</td>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>1</td>
+    <td>253</td>
   </tr>
 </table>
 
+A session layer pdu can be maximal 255 byte (2 byte header, 253 byte payload) and minimal 2 byte header.
 
 # Presentation Layer
 ======
