@@ -1,4 +1,36 @@
-# Network Layer
+# General overview
+
+<table>
+  <tr>
+    <th>Layer 3</th>
+    <th>Layer 4</th>
+    <th colspan="2">Layer 5</th>
+    <th>Layer 6</th>
+    <th colspan="3">Layer 7</th>
+  </tr>
+  <tr>
+    <td>Size</td>
+    <td> - </td>
+    <td>Flags</td>
+    <td>SessionId</td>
+    <td>Flags</td>
+    <td>Flags</td>
+    <td>CommandId</td> 
+    <td>Length</td>
+    <td>Payload</td>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>0</td>
+    <td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+    <td>249</td>
+  </tr>
+</table>
+
+# Network Layer (Layer 3)
 
 | Header | Payload |
 |--------|---------|
@@ -10,11 +42,11 @@
 
 A network layer pdu can be maximal 256 byte (1 byte header, 255 byte payload) and minimal 1 byte header.
 
-# Transport Layer
+# Transport Layer (Layer 4)
 
 The transport layer pdu does not add any kind of information.
 
-# Session Layer
+# Session Layer (Layer 5)
 
 <table>
   <tr>
@@ -35,7 +67,7 @@ The transport layer pdu does not add any kind of information.
 
 A session layer pdu can be maximal 255 byte (2 byte header, 253 byte payload) and minimal 2 byte header.
 
-# Presentation Layer
+# Presentation Layer (Layer 6)
 
 | Header | Payload |
 |--------|---------|
@@ -44,7 +76,7 @@ A session layer pdu can be maximal 255 byte (2 byte header, 253 byte payload) an
 
 A presentation layer pdu can be maximal 253 byte (1 byte flags, 252 byte payload) and minimal 1 byte header.
 
-# Application Layer
+# Application Layer (Layer 7)
 
 <table>
   <tr>
