@@ -9,7 +9,7 @@
     <th colspan="4">Layer 7</th>
   </tr>
   <tr>
-    <td>Size</td>
+    <td> - </td>
     <td> - </td>
     <td>Flags</td>
     <td>SessionId</td>
@@ -20,7 +20,7 @@
     <td>Payload</td>
   </tr>
   <tr>
-    <td>1</td>
+    <td>0</td>
     <td>0</td>
     <td>1</td>
     <td>1</td>
@@ -28,21 +28,17 @@
     <td>1</td>
     <td>1</td>
     <td>1</td>
-    <td>249</td>
+    <td>250</td>
   </tr>
 </table>
 
 # Network Layer (Layer 3)
 
-| Header | Payload |
-|--------|---------|
-| Size   | Payload |
-| 1      | 255     |
+| Payload |
+|---------|
+| 255 |
 
-+ **Size:** This is the size of the whole payload (1 byte)
-+ **Payload:** This is the payload of the network layer pdu (max. 255 byte, because the _Size_ is 1 byte)
-
-A network layer pdu can be maximal 256 byte (1 byte header, 255 byte payload) and minimal 1 byte header.
++ **Payload:** This is the payload of the network layer pdu
 
 # Transport Layer (Layer 4)
 
