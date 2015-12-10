@@ -28,7 +28,7 @@
     <td>1</td>
     <td>1</td>
     <td>1</td>
-    <td>250</td>
+    <td>255</td>
   </tr>
 </table>
 
@@ -36,7 +36,7 @@
 
 | Payload |
 |---------|
-| 255 |
+| 261 |
 
 + **Payload:** This is the payload of the network layer pdu
 
@@ -59,27 +59,25 @@ The transport layer pdu does not add any kind of information.
   <tr>
     <td>1</td>
     <td>1</td>
-    <td>253</td>
+    <td>259</td>
   </tr>
 </table>
 
 + **Flags:** This are the flags for the session layer (1 byte)
 + **SessionId:** This is the session id, which is defined to be maximal 127 
-+ **Payload:** This is the payload of the session layer pdu (max. 253 byte)
++ **Payload:** This is the payload of the session layer pdu (max. 259 byte)
 
-A session layer pdu can be maximal 255 byte (2 byte header, 253 byte payload) and minimal 2 byte header.
+A session layer pdu can be maximal 261 byte (2 byte header, 259 byte payload) and minimal 2 byte header.
 
 # Presentation Layer (Layer 6)
 
 | Header | Payload |
 |--------|---------|
 | Flags  | Payload |
-| 1      | 252     |
+| 1      | 258     |
 
 + **Flags:** This are the flags for the presentation layer (1 byte)
-+ **Payload:** This is the payload of the presentation layer pdu (max. 252 byte)
-
-A presentation layer pdu can be maximal 253 byte (1 byte flags, 252 byte payload) and minimal 1 byte header.
++ **Payload:** This is the payload of the presentation layer pdu (max. 258 byte)
 
 # Application Layer (Layer 7)
 
@@ -98,13 +96,13 @@ A presentation layer pdu can be maximal 253 byte (1 byte flags, 252 byte payload
     <td>1</td>
     <td>1</td>
     <td>1</td>
-    <td>249</td>
+    <td>255</td>
   </tr>
 </table>
 
 + **Flags:** This are the flags for the application layer (1 byte)
 + **[CommandId](https://github.com/Blackjack92/fhvRobot/wiki/Command-definitions):** This are the commands for the application layer (1 byte)
 + **Length:** This is the length og the Payload (1 byte)
-+ **Payload:** This is the payload of the application layer pdu (max. 249 byte)
++ **Payload:** This is the payload of the application layer pdu (max. 255 byte)
 
-A application layer pdu can be maximal 252 byte (3 byte header, 249 byte payload) and minimal 3 byte header.
+A application layer pdu can be maximal 258 byte (3 byte header, 255 byte payload) and minimal 3 byte header.
