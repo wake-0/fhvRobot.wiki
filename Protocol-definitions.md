@@ -105,4 +105,12 @@ A session layer pdu can be maximal 261 byte (2 byte header, 259 byte payload) an
 + **Length:** This is the length og the Payload (1 byte)
 + **Payload:** This is the payload of the application layer pdu (max. 255 byte)
 
+The extended payload flag is the second bit from the flags (0b0000 0010).
+When this flag is set the max payload length is 2 byte.
+
+| Flags  | Payload Length | Payload |
+|--------|----------------|---------|
+| 1      | 2              | 65535   |
+
 A application layer pdu can be maximal 258 byte (3 byte header, 255 byte payload) and minimal 3 byte header.
+With the extended payload length it is possible to send 65535 byte as payload (ATTENTION: when the whole payload is used the packet is larger as the allowed packet size when a packet is send via socket).
