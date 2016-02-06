@@ -2,28 +2,28 @@
 
 [[Introduction]]
 
-[[Game Concept]]
+[[GameConcept]]
 
 [[Implementation]]
 
-[[Server]]
+[[ImplementationServer]]
 
-[[Robot]]
+[[ImplementationRobot]]
 
-[[App]]
+[[ImplementationApp]]
 
-[[Game Server]]
+[[ImplementationGameServer]]
 
-[[Protocol Definition]]
+[[ProtocolDefinition]]
 
-[[Performance Analysis]]
+[[PerformanceAnalysis]]
 
-[[Security Analysis]]
+[[SecurityAnalysis]]
 
-[[Quick Start]]
+[[QuickStart]]
 
-[[Configuration]]
+[[QuickStartConfiguration]]
 
-[[Execution]]
+[[QuickStartExecution]]
 
-[[Troubleshooting]]
+[[QuickStartTroubleshooting]]
