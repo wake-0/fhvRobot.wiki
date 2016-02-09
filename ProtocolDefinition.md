@@ -107,7 +107,7 @@ A session layer pdu can be maximal 261 byte (2 byte header, 259 byte payload) an
 </table>
 
 + **Flags:** This are the flags for the application layer (1 byte)
-+ **[CommandId](https://github.com/Blackjack92/fhvRobot/wiki/Command-definitions):** This are the commands for the application layer (1 byte)
++ **[CommandId](https://github.com/Blackjack92/fhvRobot/wiki/CommandDefinition):** This are the commands for the application layer (1 byte)
 + **Length:** This is the length og the Payload (1 byte)
 + **Payload:** This is the payload of the application layer pdu (max. 255 byte)
 
