@@ -9,6 +9,7 @@ ImplementationNetworkLibrary.md ^
 ImplementationRobot.md ^
 ImplementationApp.md ^
 ImplementationGameServer.md ^
+CommandDefinition.md ^
 ProtocolDefinition.md ^
 PerformanceAnalysis.md ^
 SecurityAnalysis.md ^

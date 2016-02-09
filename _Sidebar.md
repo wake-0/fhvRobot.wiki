@@ -18,6 +18,8 @@
 
 [[ProtocolDefinition]]
 
+[[CommandDefinition]]
+
 [[PerformanceAnalysis]]
 
 [[SecurityAnalysis]]

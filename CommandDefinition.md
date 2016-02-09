@@ -1,0 +1,34 @@
+### General commands
+* DEFAULT = 0
+* CHANGE_NAME = 1
+* GENERAL_MESSAGE = 2
+* FORWARD_GENERAL_MESSAGE = 3
+* REQUEST_OPERATOR = 30
+* REQUEST_DISCONNECT = 77
+* DISCONNECTED = 78;
+
+### Robo specific commands
+* DRIVE_LEFT = 10
+* DRIVE_RIGHT = 11
+* DRIVE_BOTH = 12
+* TRIGGER_LED = 18
+
+### Camera specific commands
+* CAMERA_ON = 20
+* CAMERA_OFF = 21
+
+### App specific commands
+* ROBO_STEARING = 50
+* ROBO_NOT_STEARING = 51
+
+### Persist data commands
+* PERSIST_DATA = 60
+* REQUEST_PERSISTED_DATA = 61
+
+### Time measurement commands
+* TIME_MEASUREMENT_STARTED = 40
+* TIME_MEASUREMENT_STOPPED = 41
+* TIME_MEASUREMENT_DISMISSED = 42
+
+### Orientation commands
+* ORIENTATION_DATA = 72
