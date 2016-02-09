@@ -17,6 +17,3 @@ The server consists of one view which displays the connected roboters, the conne
 
 ### Network
 Parts of the network package are following classes: NetworkServer, MediaStreaming, Communication, Delegator, Sender and Receiver. The NetworkServer class contains for each communication (roboter, app) a Communication e.g. AppCommunication or RoboCommunication. The delegator is used for deciding which data from a communication should be delegated to another communication. It is like IPC from a operating system :D.
-
-@kwallis
-
